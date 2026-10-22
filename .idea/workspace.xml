@@ -5,6 +5,19 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="1abd298c-d3ea-4cab-8610-da51284b0145" name="Changes" comment="">
+      <change afterPath="$PROJECT_DIR$/practice6/lib/details_screen.dart" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/practice6/lib/edit_screen.dart" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/practice6/lib/routes.dart" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/practice6/lib/students.dart" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/practice6/lib/students_screen.dart" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/practice7/lib/signup_screen.dart" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/practice7/lib/summary_card.dart" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/practice8/lib/add_book_screen.dart" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/practice8/lib/detail_screen.dart" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/practice8/lib/library_screen.dart" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/practice8/lib/models/book.dart" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/practice8/lib/widgets/book_tile.dart" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/libraries/Dart_Packages.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/libraries/Dart_Packages.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
