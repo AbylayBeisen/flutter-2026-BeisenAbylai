@@ -5,50 +5,8 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="1abd298c-d3ea-4cab-8610-da51284b0145" name="Changes" comment="">
-      <change afterPath="$PROJECT_DIR$/.idea/jsonSchemas.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/mentorhub/PROPOSAL.md" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/mentorhub/TEAM.md" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/mentorhub/lib/core/api/api_client.dart" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/mentorhub/lib/core/config/app_config.dart" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/mentorhub/lib/core/errors/api_exception.dart" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/mentorhub/lib/core/errors/app_logger.dart" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/mentorhub/lib/core/storage/file_cache_storage.dart" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/mentorhub/lib/core/storage/prefs_storage.dart" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/mentorhub/lib/core/storage/secure_token_storage.dart" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/mentorhub/lib/core/theme/app_theme.dart" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/mentorhub/lib/core/widgets/state_views.dart" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/mentorhub/lib/features/auth/data/auth_repository_impl.dart" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/mentorhub/lib/features/auth/data/fake_auth_repository.dart" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/mentorhub/lib/features/auth/domain/auth_repository.dart" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/mentorhub/lib/features/auth/domain/auth_session.dart" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/mentorhub/lib/features/auth/presentation/auth_controller.dart" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/mentorhub/lib/features/auth/presentation/login_screen.dart" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/mentorhub/lib/features/mentors/data/fake_mentors_repository.dart" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/mentorhub/lib/features/mentors/data/mentors_repository_impl.dart" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/mentorhub/lib/features/mentors/domain/mentor.dart" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/mentorhub/lib/features/mentors/domain/mentors_repository.dart" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/mentorhub/lib/features/mentors/presentation/mentor_detail_screen.dart" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/mentorhub/lib/features/mentors/presentation/mentors_controller.dart" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/mentorhub/lib/features/mentors/presentation/mentors_list_screen.dart" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/mentorhub/lib/features/sessions/data/fake_sessions_repository.dart" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/mentorhub/lib/features/sessions/data/sessions_repository_impl.dart" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/mentorhub/lib/features/sessions/domain/session.dart" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/mentorhub/lib/features/sessions/domain/session_details.dart" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/mentorhub/lib/features/sessions/domain/sessions_repository.dart" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/mentorhub/lib/features/sessions/presentation/session_detail_screen.dart" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/mentorhub/lib/features/sessions/presentation/session_form_screen.dart" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/mentorhub/lib/features/sessions/presentation/sessions_controller.dart" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/mentorhub/lib/features/sessions/presentation/sessions_list_screen.dart" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/mentorhub/lib/features/settings/presentation/about_screen.dart" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/mentorhub/lib/features/settings/presentation/settings_controller.dart" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/mentorhub/lib/features/settings/presentation/settings_screen.dart" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/mentorhub/test/features/auth_test.dart" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/mentorhub/test/features/mentors_test.dart" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/mentorhub/test/features/sessions_test.dart" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/mentorhub/tool/check_layers.sh" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/Flutter.iml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/Flutter.iml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/libraries/Dart_Packages.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/libraries/Dart_Packages.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/practice15/INTERVIEW.md" beforeDir="false" afterPath="$PROJECT_DIR$/practice15/INTERVIEW.md" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
